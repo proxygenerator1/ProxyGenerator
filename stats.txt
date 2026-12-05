@@ -1,0 +1,19 @@
+Updated: 05/12/2026 19:14 (Kiev)
+Most stable proxies: 758
+Stable proxies: 1343
+Unstable proxies: 687
+Telegram proxies: 33
+Countries: 88
+HTTP: 824
+HTTPS: 980
+SOCKS4: 122
+SOCKS5: 104
+Protocol records: 2030
+Unique proxies: 1986
+
+qq.com: 1173 | mail.ru: 1061 | cloudflare.com: 1045 | paypal.com: 991 | x.com: 991 | google.com: 989 | discord.com: 987 | bing.com: 983 | wikipedia.org: 970 | steampowered.com: 965 | twitch.tv: 961 | spotify.com: 953 | tiktok.com: 953 | netflix.com: 950 | instagram.com: 949 | youtube.com: 938 | chatgpt.com: 937 | poe.com: 926 | avito.ru: 915 | dewu.com: 782 | 1xbet.com: 722
+
+Number of proxies by country:
+United States - 462, China - 278, Singapore - 124, Germany - 99, India - 72, Indonesia - 71, France - 64, Netherlands - 62, Japan - 53, Canada - 50, Hong Kong - 48, United Kingdom - 41, South Korea - 39, Thailand - 34, Mexico - 31, Poland - 27, Russia - 26, Malaysia - 25, Lithuania - 24, Finland - 23, Latvia - 23, Spain - 23, Philippines - 22, Brazil - 21, United Arab Emirates - 20, Australia - 19, Italy - 19, Romania - 15, South Africa - 15, Ireland - 14, Bangladesh - 13, Cameroon - 11, Israel - 11, Colombia - 10, Czechia - 8, Sweden - 8, Turkey - 8, Pakistan - 7, Chile - 6, Hungary - 6, Venezuela - 6, Vietnam - 6, Argentina - 5, Bulgaria - 5, Austria - 4, Ecuador - 4, Portugal - 4, Slovakia - 4, Switzerland - 4, Botswana - 3, Dominican Republic - 3, Egypt - 3, Luxembourg - 3, Taiwan - 3, El Salvador - 2, Guatemala - 2, Iran - 2, Paraguay - 2, Saudi Arabia - 2, Syria - 2, Uruguay - 2, Albania - 1, Antarctica - 1, Armenia - 1, Azerbaijan - 1, Belgium - 1, Curacao - 1, Denmark - 1, Georgia - 1, Ghana - 1, Greece - 1, Iceland - 1, Iraq - 1, Kazakhstan - 1, Kenya - 1, Lebanon - 1, Montenegro - 1, Myanmar - 1, Namibia - 1, Nepal - 1, New Zealand - 1, Oman - 1, Peru - 1, Serbia - 1, Slovenia - 1, Togo - 1, Uganda - 1, Zimbabwe - 1
+
+https://t.me/Proxy_list_Generator
