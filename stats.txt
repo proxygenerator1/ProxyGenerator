@@ -1,0 +1,19 @@
+Updated: 27/12/2026 01:37 (Kiev)
+Most stable proxies: 690
+Stable proxies: 1579
+Unstable proxies: 641
+Telegram proxies: 25
+Countries: 94
+HTTP: 1012
+HTTPS: 939
+SOCKS4: 172
+SOCKS5: 97
+Protocol records: 2220
+Unique proxies: 2173
+
+qq.com: 1386 | mail.ru: 1152 | cloudflare.com: 1083 | wikipedia.org: 1051 | paypal.com: 1046 | x.com: 1037 | spotify.com: 1028 | twitch.tv: 1023 | discord.com: 1022 | bing.com: 1020 | steampowered.com: 1013 | netflix.com: 1006 | google.com: 1003 | tiktok.com: 1003 | instagram.com: 992 | chatgpt.com: 990 | poe.com: 980 | youtube.com: 966 | avito.ru: 944 | dewu.com: 845 | 1xbet.com: 736
+
+Number of proxies by country:
+United States - 551, China - 283, Singapore - 124, India - 88, Indonesia - 88, Germany - 76, Hong Kong - 56, Canada - 55, Japan - 52, France - 49, Netherlands - 49, Mexico - 45, Romania - 43, South Korea - 43, Australia - 42, South Africa - 33, United Kingdom - 31, Spain - 30, Brazil - 28, Poland - 28, Thailand - 28, Philippines - 27, Malaysia - 26, Bangladesh - 21, Israel - 19, Italy - 18, United Arab Emirates - 17, Russia - 16, Pakistan - 15, Cameroon - 12, Colombia - 12, Switzerland - 12, Sweden - 11, Ukraine - 11, Finland - 9, Lithuania - 9, Argentina - 8, Peru - 8, Vietnam - 8, Ecuador - 7, Hungary - 7, Ireland - 7, Taiwan - 7, Venezuela - 7, Bulgaria - 5, Paraguay - 5, Turkey - 5, Botswana - 4, Dominican Republic - 4, Latvia - 4, Albania - 3, Chile - 3, Czechia - 3, Egypt - 3, Georgia - 3, Iran - 3, Kenya - 3, Libya - 3, New Zealand - 3, Nigeria - 3, Portugal - 3, Bosnia and Herzegovina - 2, Cambodia - 2, Cyprus - 2, Greece - 2, Honduras - 2, Iraq - 2, Myanmar - 2, North Macedonia - 2, Serbia - 2, Syria - 2, Uruguay - 2, Austria - 1, Belgium - 1, Curacao - 1, Denmark - 1, Ghana - 1, Guatemala - 1, Iceland - 1, Kyrgyzstan - 1, Luxembourg - 1, Madagascar - 1, Moldova - 1, Montenegro - 1, Namibia - 1, Nepal - 1, Niger - 1, Norway - 1, Panama - 1, Slovakia - 1, Tanzania - 1, Togo - 1, Uganda - 1, Zimbabwe - 1
+
+https://t.me/Proxy_list_Generator
