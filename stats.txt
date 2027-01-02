@@ -1,0 +1,19 @@
+Updated: 02/01/2027 13:38 (Kiev)
+Most stable proxies: 662
+Stable proxies: 1566
+Unstable proxies: 1000
+Telegram proxies: 44
+Countries: 99
+HTTP: 1303
+HTTPS: 908
+SOCKS4: 202
+SOCKS5: 153
+Protocol records: 2566
+Unique proxies: 2542
+
+qq.com: 1478 | mail.ru: 1218 | cloudflare.com: 1070 | x.com: 991 | netflix.com: 977 | wikipedia.org: 977 | google.com: 974 | tiktok.com: 969 | steampowered.com: 963 | bing.com: 956 | instagram.com: 948 | paypal.com: 942 | discord.com: 941 | avito.ru: 932 | twitch.tv: 932 | youtube.com: 929 | spotify.com: 907 | chatgpt.com: 894 | poe.com: 889 | dewu.com: 766 | 1xbet.com: 671
+
+Number of proxies by country:
+United States - 553, China - 310, Singapore - 156, Canada - 128, India - 110, Germany - 98, Australia - 82, Indonesia - 79, Japan - 76, Hong Kong - 70, Spain - 59, Taiwan - 59, Malaysia - 55, South Korea - 52, Romania - 46, United Kingdom - 44, Netherlands - 38, France - 34, Brazil - 32, Mexico - 30, South Africa - 30, Thailand - 30, Sweden - 29, Bangladesh - 22, Israel - 19, Philippines - 19, Poland - 17, Italy - 16, United Arab Emirates - 15, Bulgaria - 12, Cameroon - 11, Lithuania - 11, Switzerland - 11, Vietnam - 11, Pakistan - 10, Argentina - 9, Russia - 9, Ukraine - 9, Venezuela - 8, Albania - 7, Czechia - 7, Hungary - 7, Ecuador - 6, Latvia - 6, Finland - 5, Kenya - 5, Turkey - 5, Austria - 4, Bosnia and Herzegovina - 4, Chile - 4, Dominican Republic - 4, Ireland - 4, Moldova - 4, Paraguay - 4, Peru - 4, Serbia - 4, Colombia - 3, Egypt - 3, Iraq - 3, New Zealand - 3, Nigeria - 3, North Macedonia - 3, Norway - 3, Portugal - 3, Botswana - 2, Cambodia - 2, Cyprus - 2, Georgia - 2, Greece - 2, Guatemala - 2, Iceland - 2, Kazakhstan - 2, Kyrgyzstan - 2, Luxembourg - 2, Mongolia - 2, Palestine - 2, Syria - 2, Uruguay - 2, Antarctica - 1, Belgium - 1, Bolivia - 1, Curacao - 1, Denmark - 1, Estonia - 1, Gambia - 1, Ghana - 1, Honduras - 1, Kosovo - 1, Libya - 1, Montenegro - 1, Namibia - 1, Niger - 1, Oman - 1, Panama - 1, Qatar - 1, Slovakia - 1, Slovenia - 1, Togo - 1, Uganda - 1
+
+https://t.me/Proxy_list_Generator
